@@ -1,5 +1,3 @@
-# Skript
-
 If you have Skript installed, you may use the following:
 
 ### Expressions
